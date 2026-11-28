@@ -1,17 +1,17 @@
 {
     "id": "new-icons",
-    "homepage": "https://github.com/qumeqa/zen-icons",
+    "homepage": "https://github.com/afridho/zen-icons",
     "author": "qumeqa",
     "name": "New Icons",
     "description": "New icons for the toolbar, popups, site data panel, and better locale button",
-    "version": "1.4",
+    "version": "1.5",
     "createdAt": "2025-12-24",
-    "updatedAt": "2026-02-19",
+    "updatedAt": "2026-11-28",
     "style": { 
         "chrome": "userChrome.css"
     },
-    "readme": "https://raw.githubusercontent.com/qumeqa/zen-icons/refs/heads/main/README.md",
-    "image": "https://raw.githubusercontent.com/qumeqa/zen-icons/refs/heads/main/photo/cover.png",
+    "readme": "https://raw.githubusercontent.com/afridho/zen-icons/refs/heads/main/README.md",
+    "image": "https://raw.githubusercontent.com/afridho/zen-icons/refs/heads/main/photo/cover.png",
     "tags": [
         "Icon",
         "Icons",
