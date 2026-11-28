@@ -1,7 +1,7 @@
 # New Icons
 New icons for the toolbar, popups, site data panel, and better locale button
 
-Version 1.5 adapts the icon pack to Zen Browser 1.24.3b (Firefox 160), including the toolbar navigation and Compact Mode icons. Install the fork from `https://github.com/afridho/zen-icons` in Sine.
+Version 1.6 restores the softer dark-theme icon contrast while keeping the toolbar navigation and Compact Mode fixes for Zen Browser 1.24.3b (Firefox 160). Install the fork from `https://github.com/afridho/zen-icons` in Sine.
 
 Based on [qumeqa/zen-icons](https://github.com/qumeqa/zen-icons).
 

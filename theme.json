@@ -4,9 +4,9 @@
     "author": "qumeqa",
     "name": "New Icons",
     "description": "New icons for the toolbar, popups, site data panel, and better locale button",
-    "version": "1.5",
+    "version": "1.6",
     "createdAt": "2025-12-24",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-11-28T16:27:44Z",
     "style": { 
         "chrome": "userChrome.css"
     },
